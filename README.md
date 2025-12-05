@@ -1,18 +1,6 @@
 # Peerpal - ALU Peer-Peer Support Platform
 ALU Peerpal is a peer-to-peer academic support platform designed specifically for African Leadership University students. It connects learners with helpful peers based on course needs, availability, and academic context which creates a timely, structured, and collaborative learning.
 
-## 🏗️ Architecture
-
-### System Components
-- **Frontend**: React 18 with Vite build tool
-- **Styling**: Tailwind CSS for responsive design
-- **State Management**: React Context API for authentication
-- **Real-time**: WebSocket integration for live notifications
-- **API Communication**: RESTful services with Axios
-- **Authentication**: JWT-based authentication system
-
-## Features
-
 ### Core Functionality
 - **Peer Matching**: Find support partners based on skills and availability
 - **Session Scheduling**: Book and manage tutoring sessions
@@ -30,11 +18,6 @@ ALU Peerpal is a peer-to-peer academic support platform designed specifically fo
 - **Lucide React** - Icon library
 - **Axios** - HTTP client
 - **React Router** - Client-side routing
-
-### Development Tools
-- **ESLint** - Code linting
-- **PostCSS** - CSS processing
-- **Git** - Version control
 
 ## Installation & Setup
 
