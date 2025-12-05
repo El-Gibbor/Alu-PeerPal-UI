@@ -1,4 +1,4 @@
-# Peerpal - ALU Peer-Peer Support Platform
+# Peerpal - ALU Peer Support Platform
 ALU Peerpal is a peer-to-peer academic support platform designed specifically for African Leadership University students. It connects learners with helpful peers based on course needs, availability, and academic context which creates a timely, structured, and collaborative learning.
 
 ### Core Functionality
