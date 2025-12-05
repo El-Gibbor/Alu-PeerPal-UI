@@ -9,16 +9,6 @@ ALU Peerpal is a peer-to-peer academic support platform designed specifically fo
 - **Support Tickets**: Request help with technical or academic issues
 - **Real-time Notifications**: Instant updates on session bookings and peer availability
 
-## Tech Stack
-
-### Frontend
-- **React 18** - UI framework
-- **Vite** - Build tool and dev server
-- **Tailwind CSS** - Utility-first CSS framework
-- **Lucide React** - Icon library
-- **Axios** - HTTP client
-- **React Router** - Client-side routing
-
 ## Installation & Setup
 
 ### Prerequisites
