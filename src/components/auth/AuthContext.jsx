@@ -67,7 +67,7 @@ export const AuthProvider = ({ children }) => {
 
     const confirmRegistration = async (email, confirmationCode) => {
         try {
-            const response = await fetch('https://study-buddy-api-yaoz.onrender.com/api/v1/auth/confirm', {
+            const response = await fetch('https://study-buddy-api-wy81.onrender.com/api/v1/auth/confirm', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -92,7 +92,7 @@ export const AuthProvider = ({ children }) => {
 
     const resendConfirmationCode = async (email) => {
         try {
-            const response = await fetch('https://study-buddy-api-yaoz.onrender.com/api/v1/auth/resend-code', {
+            const response = await fetch('https://study-buddy-api-wy81.onrender.com/api/v1/auth/resend-code', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
